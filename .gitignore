@@ -1,0 +1,58 @@
+*.pyc
+__pycache__/
+.pytest_cache/
+.coverage
+htmlcov/
+*.egg-info/
+dist/
+build/
+
+# Virtual Environment
+.venv/
+venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Database
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Node (if using any frontend)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Prisma
+.env.*.local
+prisma/.env
+
+# Testing
+.pytest_cache/
+.tox/
+htmlcov/
+
+# Temporary files
+*.tmp
+temp/
+tmp/

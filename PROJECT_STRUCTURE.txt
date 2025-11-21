@@ -1,0 +1,78 @@
+recipe-services/
+│
+├── .venv/                          # Single virtual environment for all services
+│
+├── src/                            # All source code
+│   ├── __init__.py
+│   │
+│   ├── scraper/                    # Scraping service
+│   │   ├── __init__.py
+│   │   ├── scraper_service.py      # Core scraping logic
+│   │   └── exceptions.py           # Scraper-specific exceptions
+│   │
+│   ├── formatter/                  # URL formatter service
+│   │   ├── __init__.py
+│   │   ├── bulk_formatter.py       # Formatting logic
+│   │   └── utils.py                # Helper functions
+│   │
+│   ├── parser/                     # Ingredient parser/normalizer
+│   │   ├── __init__.py
+│   │   ├── ingredient_normalizer.py # Normalization logic
+│   │   └── utils.py                # Parser helpers
+│   │
+│   ├── pipeline/                   # Orchestration
+│   │   ├── __init__.py
+│   │   ├── recipe_pipeline.py      # Main pipeline class
+│   │   └── models.py               # Data models/schemas
+│   │
+│   ├── database/                   # Database operations
+│   │   ├── __init__.py
+│   │   ├── recipe_db.py            # Database client
+│   │   └── models.py               # Prisma models/schemas
+│   │
+│   └── api/                        # API endpoints
+│       ├── __init__.py
+│       ├── scraper_routes.py       # Scraper endpoints
+│       ├── parser_routes.py        # Parser endpoints
+│       ├── pipeline_routes.py      # Pipeline endpoints
+│       ├── middleware.py           # CORS, error handling
+│       └── main.py                 # Main Flask/FastAPI app
+│
+├── tests/                          # Tests
+│   ├── __init__.py
+│   ├── test_scraper.py
+│   ├── test_formatter.py
+│   ├── test_parser.py
+│   ├── test_pipeline.py
+│   └── fixtures/
+│       └── sample_recipes.json
+│
+├── prisma/                         # Database schema
+│   ├── schema.prisma
+│   └── migrations/
+│
+├── config/                         # Configuration
+│   ├── __init__.py
+│   ├── settings.py                 # Environment variables, settings
+│   └── logging.py                  # Logging configuration
+│
+├── scripts/                        # Utility scripts
+│   ├── __init__.py
+│   ├── setup_db.py                 # Database setup
+│   ├── seed_data.py                # Sample data
+│   └── dev_server.py               # Local development server
+│
+├── docker/                         # Docker support (optional)
+│   ├── Dockerfile
+│   └── docker-compose.yml
+│
+├── .env                            # Environment variables (add to .gitignore!)
+├── .env.example                    # Example env file
+├── .gitignore                      # Git ignore file
+├── requirements.txt                # Python dependencies
+├── requirements-dev.txt            # Development dependencies (pytest, black, etc)
+├── README.md                       # Project documentation
+├── SETUP.md                        # Setup instructions
+├── ARCHITECTURE.md                 # Architecture overview
+├── pyproject.toml                  # Python project config
+└── pytest.ini                      # Pytest config
